@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Coaching</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(black, #111);
+    }
+
+    h1 {
+      font-size: 48px;
+    }
+
+    .btn {
+      background: #00ff88;
+      color: black;
+      padding: 15px 30px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1;
+    }
+
+    .pricing {
+      background: #111;
+      text-align: center;
+      padding: 40px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Oppnå varige resultater</h1>
+  <p>Personlig coaching tilpasset deg</p>
+  <a href="#" class="btn">Book gratis samtale</a>
+</header>
+
+<section>
+  <h2>Tjenester</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Trening</h3>
+      <p>Skreddersydd treningsprogram</p>
+    </div>
+    <div class="card">
+      <h3>Kosthold</h3>
+      <p>Personlig kostholdsplan</p>
+    </div>
+    <div class="card">
+      <h3>Oppfølging</h3>
+      <p>Ukentlig feedback</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Pris</h2>
+  <div class="pricing">
+    <h3>2800 kr / mnd</h3>
+    <p>Ingen bindingstid</p>
+    <a href="#" class="btn">Start nå</a>
+  </div>
+</section>
+
+</body>
+</html>
